@@ -1,0 +1,19 @@
+Design Name: inverter
+Run Directory: /openlane/designs/inverter/runs/RUN_2026.01.04_05.09.34
+----------------------------------------
+
+Magic DRC Summary:
+Source: /openlane/designs/inverter/runs/RUN_2026.01.04_05.09.34/reports/signoff/drc.rpt
+Total Magic DRC violations is 0
+----------------------------------------
+
+LVS Summary:
+Source: /openlane/designs/inverter/runs/RUN_2026.01.04_05.09.34/logs/signoff/35-inverter.lef.lvs.log
+Number of nets: 6                          |Number of nets: 6                          
+Design is LVS clean.
+----------------------------------------
+
+Antenna Summary:
+Source: /openlane/designs/inverter/runs/RUN_2026.01.04_05.09.34/logs/signoff/37-arc.log
+Pin violations: 0
+Net violations: 0

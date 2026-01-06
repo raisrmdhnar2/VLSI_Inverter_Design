@@ -1,0 +1,6 @@
+<< properties >>
+string FIXED_BBOX 0 0 30000 30000
+string GDS_END 291918
+string GDS_FILE /openlane/designs/inverter/runs/RUN_2026.01.04_05.09.34/results/signoff/inverter.magic.gds
+string GDS_START 37244
+<< end >>

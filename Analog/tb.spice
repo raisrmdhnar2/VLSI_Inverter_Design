@@ -1,0 +1,35 @@
+* inverter_tb.spice
+
+* Include PDK models
+.lib $PDK_ROOT/sky130A/libs.tech/ngspice/sky130.lib.spice tt
+
+* Include DUTs
+.include inverter_layout.spice
+.include Inverter_schematic.spice
+
+* Power supply
+VDD VDD 0 1.8
+
+* Input stimulus
+Vin Vin 0 PULSE(0 1.8 0 1n 1n 500n 1u)
+
+* Instantiate layout inverter
+Xlayout Vin Vout_layout VDD 0 inverter
+
+* Instantiate schematic inverter
+Xschem Vin Vout_schematic VDD 0 InverterX
+
+.tran 1n 5u
+
+.control
+run
+
+* Grafik 1: Input vs Output Layout
+plot Vin Vout_layout
+
+* Grafik 2: Input vs Output Schematic
+plot Vin Vout_schematic
+
+.endc
+
+.end

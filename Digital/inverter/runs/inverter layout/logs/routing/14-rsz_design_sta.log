@@ -1,0 +1,241 @@
+OpenROAD 41a51eaf4ca2171c92ff38afb91eb37bbd3f36da 
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO]: Reading ODB at '/openlane/designs/inverter/runs/RUN_2026.01.04_05.09.34/tmp/13-inverter.odb'…
+define_corners Typical
+read_liberty -corner Typical /opt/pdk/share/pdk/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+Using 1e-12 for capacitance...
+Using 1e+03 for resistance...
+Using 1e-09 for time...
+Using 1e+00 for voltage...
+Using 1e-03 for current...
+Using 1e-09 for power...
+Using 1e-06 for distance...
+Reading design constraints file at '/openlane/designs/inverter/runs/RUN_2026.01.04_05.09.34/tmp/13-inverter.sdc'…
+[INFO]: Setting RC values...
+[WARNING GRT-0026] Missing route to pin input1/A.
+[WARNING GRT-0026] Missing route to pin input1/X.
+min_report
+
+===========================================================================
+report_checks -path_delay min (Hold)
+============================================================================
+======================= Typical Corner ===================================
+
+Startpoint: Vin (input port clocked by __VIRTUAL_CLK__)
+Endpoint: Vout (output port clocked by __VIRTUAL_CLK__)
+Path Group: __VIRTUAL_CLK__
+Path Type: min
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                  0.00    0.00    0.00   clock __VIRTUAL_CLK__ (rise edge)
+                          0.00    0.00   clock network delay (ideal)
+                          2.00    2.00 ^ input external delay
+                  0.02    0.01    2.01 ^ Vin (in)
+     1    0.00                           Vin (net)
+                  0.02    0.00    2.01 ^ input1/A (sky130_fd_sc_hd__dlymetal6s2s_1)
+                  0.08    0.09    2.10 ^ input1/X (sky130_fd_sc_hd__dlymetal6s2s_1)
+     1    0.00                           net1 (net)
+                  0.08    0.00    2.10 ^ _0_/A (sky130_fd_sc_hd__inv_2)
+                  0.04    0.05    2.15 v _0_/Y (sky130_fd_sc_hd__inv_2)
+     1    0.01                           net2 (net)
+                  0.04    0.00    2.15 v output2/A (sky130_fd_sc_hd__clkbuf_4)
+                  0.08    0.17    2.32 v output2/X (sky130_fd_sc_hd__clkbuf_4)
+     1    0.03                           Vout (net)
+                  0.08    0.00    2.32 v Vout (out)
+                                  2.32   data arrival time
+
+                  0.00    0.00    0.00   clock __VIRTUAL_CLK__ (rise edge)
+                          0.00    0.00   clock network delay (ideal)
+                          0.25    0.25   clock uncertainty
+                          0.00    0.25   clock reconvergence pessimism
+                         -2.00   -1.75   output external delay
+                                 -1.75   data required time
+-----------------------------------------------------------------------------
+                                 -1.75   data required time
+                                 -2.32   data arrival time
+-----------------------------------------------------------------------------
+                                  4.07   slack (MET)
+
+
+
+min_report_end
+max_report
+
+===========================================================================
+report_checks -path_delay max (Setup)
+============================================================================
+======================= Typical Corner ===================================
+
+Startpoint: Vin (input port clocked by __VIRTUAL_CLK__)
+Endpoint: Vout (output port clocked by __VIRTUAL_CLK__)
+Path Group: __VIRTUAL_CLK__
+Path Type: max
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                  0.00    0.00    0.00   clock __VIRTUAL_CLK__ (rise edge)
+                          0.00    0.00   clock network delay (ideal)
+                          2.00    2.00 v input external delay
+                  0.01    0.00    2.00 v Vin (in)
+     1    0.00                           Vin (net)
+                  0.01    0.00    2.00 v input1/A (sky130_fd_sc_hd__dlymetal6s2s_1)
+                  0.05    0.13    2.13 v input1/X (sky130_fd_sc_hd__dlymetal6s2s_1)
+     1    0.00                           net1 (net)
+                  0.05    0.00    2.13 v _0_/A (sky130_fd_sc_hd__inv_2)
+                  0.06    0.07    2.21 ^ _0_/Y (sky130_fd_sc_hd__inv_2)
+     1    0.01                           net2 (net)
+                  0.06    0.00    2.21 ^ output2/A (sky130_fd_sc_hd__clkbuf_4)
+                  0.11    0.20    2.40 ^ output2/X (sky130_fd_sc_hd__clkbuf_4)
+     1    0.03                           Vout (net)
+                  0.11    0.00    2.40 ^ Vout (out)
+                                  2.40   data arrival time
+
+                  0.00   10.00   10.00   clock __VIRTUAL_CLK__ (rise edge)
+                          0.00   10.00   clock network delay (ideal)
+                         -0.25    9.75   clock uncertainty
+                          0.00    9.75   clock reconvergence pessimism
+                         -2.00    7.75   output external delay
+                                  7.75   data required time
+-----------------------------------------------------------------------------
+                                  7.75   data required time
+                                 -2.40   data arrival time
+-----------------------------------------------------------------------------
+                                  5.35   slack (MET)
+
+
+
+max_report_end
+checks_report
+
+===========================================================================
+report_checks -unconstrained
+===========================================================================
+======================= Typical Corner ===================================
+
+Startpoint: Vin (input port clocked by __VIRTUAL_CLK__)
+Endpoint: Vout (output port clocked by __VIRTUAL_CLK__)
+Path Group: __VIRTUAL_CLK__
+Path Type: max
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                  0.00    0.00    0.00   clock __VIRTUAL_CLK__ (rise edge)
+                          0.00    0.00   clock network delay (ideal)
+                          2.00    2.00 v input external delay
+                  0.01    0.00    2.00 v Vin (in)
+     1    0.00                           Vin (net)
+                  0.01    0.00    2.00 v input1/A (sky130_fd_sc_hd__dlymetal6s2s_1)
+                  0.05    0.13    2.13 v input1/X (sky130_fd_sc_hd__dlymetal6s2s_1)
+     1    0.00                           net1 (net)
+                  0.05    0.00    2.13 v _0_/A (sky130_fd_sc_hd__inv_2)
+                  0.06    0.07    2.21 ^ _0_/Y (sky130_fd_sc_hd__inv_2)
+     1    0.01                           net2 (net)
+                  0.06    0.00    2.21 ^ output2/A (sky130_fd_sc_hd__clkbuf_4)
+                  0.11    0.20    2.40 ^ output2/X (sky130_fd_sc_hd__clkbuf_4)
+     1    0.03                           Vout (net)
+                  0.11    0.00    2.40 ^ Vout (out)
+                                  2.40   data arrival time
+
+                  0.00   10.00   10.00   clock __VIRTUAL_CLK__ (rise edge)
+                          0.00   10.00   clock network delay (ideal)
+                         -0.25    9.75   clock uncertainty
+                          0.00    9.75   clock reconvergence pessimism
+                         -2.00    7.75   output external delay
+                                  7.75   data required time
+-----------------------------------------------------------------------------
+                                  7.75   data required time
+                                 -2.40   data arrival time
+-----------------------------------------------------------------------------
+                                  5.35   slack (MET)
+
+
+
+
+===========================================================================
+report_checks --slack_max -0.01
+============================================================================
+======================= Typical Corner ===================================
+
+No paths found.
+
+
+===========================================================================
+ report_check_types -max_slew -max_cap -max_fanout -violators
+============================================================================
+======================= Typical Corner ===================================
+
+
+
+===========================================================================
+report_parasitic_annotation -report_unannotated
+============================================================================
+Found 4 unannotated drivers.
+ Vin
+ _0_/Y
+ input1/X
+ output2/X
+Found 0 partially unannotated drivers.
+
+===========================================================================
+max slew violation count 0
+max fanout violation count 0
+max cap violation count 0
+============================================================================
+
+===========================================================================
+check_setup -verbose -unconstrained_endpoints -multiple_clock -no_clock -no_input_delay -loops -generated_clocks
+===========================================================================
+checks_report_end
+power_report
+
+===========================================================================
+ report_power
+============================================================================
+======================= Typical Corner ===================================
+
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Combinational          5.51e-07   8.06e-07   3.01e-10   1.36e-06 100.0%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  5.51e-07   8.06e-07   3.01e-10   1.36e-06 100.0%
+                          40.6%      59.4%       0.0%
+
+power_report_end
+summary_report
+
+===========================================================================
+report_tns
+============================================================================
+tns 0.00
+
+===========================================================================
+report_wns
+============================================================================
+wns 0.00
+
+===========================================================================
+report_worst_slack -max (Setup)
+============================================================================
+worst slack 5.35
+
+===========================================================================
+report_worst_slack -min (Hold)
+============================================================================
+worst slack 4.07
+summary_report_end
+area_report
+
+===========================================================================
+report_design_area
+============================================================================
+Design area 277 u^2 2% utilization.
+area_report_end
+[WARNING] Did not save OpenROAD database!
+Writing SDF to '/openlane/designs/inverter/runs/RUN_2026.01.04_05.09.34/results/signoff/inverter.sdf'…
+Writing timing model to '/openlane/designs/inverter/runs/RUN_2026.01.04_05.09.34/results/signoff/inverter.lib'…

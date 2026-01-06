@@ -1,0 +1,1 @@
+lvs {/openlane/designs/inverter/runs/RUN_2026.01.04_05.09.34/results/signoff/inverter.spice inverter} {/openlane/designs/inverter/runs/RUN_2026.01.04_05.09.34/tmp/signoff/32-inverter.pnl.v inverter} /opt/pdk/share/pdk/sky130A/libs.tech/netgen/sky130A_setup.tcl /openlane/designs/inverter/runs/RUN_2026.01.04_05.09.34/logs/signoff/35-inverter.lef.lvs.log -json

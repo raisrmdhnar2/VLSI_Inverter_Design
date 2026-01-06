@@ -1,0 +1,44 @@
+
+===========================================================================
+report_checks -path_delay min (Hold)
+============================================================================
+======================= Typical Corner ===================================
+
+Startpoint: Vin (input port clocked by __VIRTUAL_CLK__)
+Endpoint: Vout (output port clocked by __VIRTUAL_CLK__)
+Path Group: __VIRTUAL_CLK__
+Path Type: min
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                  0.00    0.00    0.00   clock __VIRTUAL_CLK__ (rise edge)
+                          0.00    0.00   clock network delay (ideal)
+                          2.00    2.00 ^ input external delay
+                  0.02    0.01    2.01 ^ Vin (in)
+     1    0.00                           Vin (net)
+                  0.02    0.00    2.01 ^ input1/A (sky130_fd_sc_hd__dlymetal6s2s_1)
+                  0.08    0.09    2.10 ^ input1/X (sky130_fd_sc_hd__dlymetal6s2s_1)
+     1    0.00                           net1 (net)
+                  0.08    0.00    2.10 ^ _0_/A (sky130_fd_sc_hd__inv_2)
+                  0.04    0.05    2.15 v _0_/Y (sky130_fd_sc_hd__inv_2)
+     1    0.01                           net2 (net)
+                  0.04    0.00    2.15 v output2/A (sky130_fd_sc_hd__clkbuf_4)
+                  0.08    0.17    2.32 v output2/X (sky130_fd_sc_hd__clkbuf_4)
+     1    0.03                           Vout (net)
+                  0.08    0.00    2.32 v Vout (out)
+                                  2.32   data arrival time
+
+                  0.00    0.00    0.00   clock __VIRTUAL_CLK__ (rise edge)
+                          0.00    0.00   clock network delay (ideal)
+                          0.25    0.25   clock uncertainty
+                          0.00    0.25   clock reconvergence pessimism
+                         -2.00   -1.75   output external delay
+                                 -1.75   data required time
+-----------------------------------------------------------------------------
+                                 -1.75   data required time
+                                 -2.32   data arrival time
+-----------------------------------------------------------------------------
+                                  4.07   slack (MET)
+
+
+

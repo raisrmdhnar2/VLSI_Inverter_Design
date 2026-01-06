@@ -1,0 +1,98 @@
+VERSION 5.7 ;
+  NOWIREEXTENSIONATPIN ON ;
+  DIVIDERCHAR "/" ;
+  BUSBITCHARS "[]" ;
+MACRO inverter
+  CLASS BLOCK ;
+  FOREIGN inverter ;
+  ORIGIN 0.000 0.000 ;
+  SIZE 150.000 BY 150.000 ;
+  PIN VGND
+    DIRECTION INOUT ;
+    USE GROUND ;
+    PORT
+      LAYER met4 ;
+        RECT 34.000 16.080 35.600 133.520 ;
+    END
+    PORT
+      LAYER met4 ;
+        RECT 74.000 16.080 75.600 133.520 ;
+    END
+    PORT
+      LAYER met4 ;
+        RECT 114.000 16.080 115.600 133.520 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 14.940 35.470 135.020 37.070 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 14.940 75.470 135.020 77.070 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 14.940 115.470 135.020 117.070 ;
+    END
+  END VGND
+  PIN VPWR
+    DIRECTION INOUT ;
+    USE POWER ;
+    PORT
+      LAYER met4 ;
+        RECT 30.700 16.080 32.300 133.520 ;
+    END
+    PORT
+      LAYER met4 ;
+        RECT 70.700 16.080 72.300 133.520 ;
+    END
+    PORT
+      LAYER met4 ;
+        RECT 110.700 16.080 112.300 133.520 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 14.940 32.170 135.020 33.770 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 14.940 72.170 135.020 73.770 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 14.940 112.170 135.020 113.770 ;
+    END
+  END VPWR
+  PIN Vin
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.126000 ;
+    PORT
+      LAYER met2 ;
+        RECT 148.210 146.000 148.490 150.000 ;
+    END
+  END Vin
+  PIN Vout
+    DIRECTION OUTPUT TRISTATE ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.795200 ;
+    PORT
+      LAYER met2 ;
+        RECT 0.090 0.000 0.370 4.000 ;
+    END
+  END Vout
+  OBS
+      LAYER li1 ;
+        RECT 15.180 16.235 134.780 133.365 ;
+      LAYER met1 ;
+        RECT 0.070 16.080 148.510 133.520 ;
+      LAYER met2 ;
+        RECT 0.100 145.720 147.930 146.000 ;
+        RECT 0.100 4.280 148.480 145.720 ;
+        RECT 0.650 4.000 148.480 4.280 ;
+      LAYER met3 ;
+        RECT 30.710 16.155 115.590 133.445 ;
+  END
+END inverter
+END LIBRARY
+

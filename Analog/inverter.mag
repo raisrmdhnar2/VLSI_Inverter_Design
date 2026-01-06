@@ -1,0 +1,110 @@
+magic
+tech sky130A
+timestamp 1767646169
+<< nwell >>
+rect -135 180 85 320
+<< nmos >>
+rect 0 0 15 100
+<< pmos >>
+rect -15 200 15 300
+<< ndiff >>
+rect -50 85 0 100
+rect -50 15 -35 85
+rect -15 15 0 85
+rect -50 0 0 15
+rect 15 85 65 100
+rect 15 15 30 85
+rect 50 15 65 85
+rect 15 0 65 15
+<< pdiff >>
+rect -65 285 -15 300
+rect -65 215 -50 285
+rect -30 215 -15 285
+rect -65 200 -15 215
+rect 15 285 65 300
+rect 15 215 30 285
+rect 50 215 65 285
+rect 15 200 65 215
+<< ndiffc >>
+rect -35 15 -15 85
+rect 30 15 50 85
+<< pdiffc >>
+rect -50 215 -30 285
+rect 30 215 50 285
+<< psubdiff >>
+rect -100 85 -50 100
+rect -100 15 -85 85
+rect -65 15 -50 85
+rect -100 0 -50 15
+<< nsubdiff >>
+rect -115 285 -65 300
+rect -115 215 -100 285
+rect -80 215 -65 285
+rect -115 200 -65 215
+<< psubdiffcont >>
+rect -85 15 -65 85
+<< nsubdiffcont >>
+rect -100 215 -80 285
+<< poly >>
+rect -15 300 15 315
+rect -15 170 15 200
+rect -30 160 15 170
+rect -30 140 -15 160
+rect 5 140 15 160
+rect -30 130 15 140
+rect 0 100 15 130
+rect 0 -15 15 0
+<< polycont >>
+rect -15 140 5 160
+<< locali >>
+rect -110 285 -20 295
+rect -110 215 -100 285
+rect -80 215 -50 285
+rect -30 215 -20 285
+rect -110 205 -20 215
+rect 20 285 60 295
+rect 20 215 30 285
+rect 50 215 60 285
+rect 20 205 60 215
+rect 40 170 60 205
+rect -50 160 15 170
+rect -50 140 -15 160
+rect 5 140 15 160
+rect -50 130 15 140
+rect 40 130 80 170
+rect 40 95 60 130
+rect -95 85 -5 95
+rect -95 15 -85 85
+rect -65 15 -35 85
+rect -15 15 -5 85
+rect -95 5 -5 15
+rect 20 85 60 95
+rect 20 15 30 85
+rect 50 15 60 85
+rect 20 5 60 15
+<< viali >>
+rect -100 215 -80 285
+rect -50 215 -30 285
+rect -85 15 -65 85
+rect -35 15 -15 85
+<< metal1 >>
+rect -135 285 -20 295
+rect -135 215 -100 285
+rect -80 215 -50 285
+rect -30 215 -20 285
+rect -135 205 -20 215
+rect -120 85 -5 95
+rect -120 15 -85 85
+rect -65 15 -35 85
+rect -15 15 -5 85
+rect -120 5 -5 15
+<< labels >>
+flabel locali -50 130 15 170 0 FreeSans 80 0 0 0 Vin
+port 0 nsew
+flabel locali 40 130 80 170 0 FreeSans 80 0 0 0 Vout
+port 1 nsew
+flabel nwell -135 235 -95 275 0 FreeSans 80 0 0 0 VDD
+port 2 nsew
+flabel metal1 -120 30 -80 70 0 FreeSans 80 0 0 0 GND
+port 3 nsew
+<< end >>
